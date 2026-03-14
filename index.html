@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HirePrep | Job Portal & Preparation</title>
+    <meta name="description" content="The ultimate platform for job seekers. Find jobs, prepare for interviews, and master DSA with our comprehensive resources.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+    <div class="glow-bg"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-icon">H</span>
+                <span class="logo-text">HirePrep</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#jobs" class="nav-link" data-page="jobs">Jobs</a></li>
+                <li><a href="#prep" class="nav-link" data-page="prep">Preparation</a></li>
+                <li><a href="#companies" class="nav-link" data-page="companies">Companies</a></li>
+                <li><a href="#dsa" class="nav-link" data-page="dsa">DSA Sheet</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary">Login</button>
+                <div class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <!-- Content will be injected here by app.js -->
+        <section id="home" class="page-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title animate-up">Your Career Journey <span class="gradient-text">Starts Here.</span></h1>
+                    <p class="hero-subtitle animate-up delay-1">Find top-tier jobs and master the skills needed to land your dream offer. All-in-one preparation for land, prep, and succeed.</p>
+                    <div class="hero-btns animate-up delay-2">
+                        <button class="btn btn-large btn-primary" onclick="window.location.hash='jobs'">Browse Jobs</button>
+                        <button class="btn btn-large btn-outline" onclick="window.location.hash='prep'">Start Prep</button>
+                    </div>
+                </div>
+                <div class="hero-visual animate-fade-in delay-1">
+                    <div class="visual-card main-card">
+                        <div class="card-line"></div>
+                        <div class="card-line short"></div>
+                    </div>
+                    <div class="visual-card floating float-1"></div>
+                    <div class="visual-card floating float-2"></div>
+                </div>
+            </div>
+
+            <section class="features-grid">
+                <div class="feature-card" onclick="window.location.hash='jobs'">
+                    <div class="feature-icon job-icon"></div>
+                    <h3>Curated Jobs</h3>
+                    <p>Access high-growth opportunities from top tech companies and startups.</p>
+                </div>
+                <div class="feature-card" onclick="window.location.hash='prep'">
+                    <div class="feature-icon prep-icon"></div>
+                    <h3>Prep Material</h3>
+                    <p>Aptitude, Technical, and HR preparation notes with practice problems.</p>
+                </div>
+                <div class="feature-card" onclick="window.location.hash='companies'">
+                    <div class="feature-icon company-icon"></div>
+                    <h3>Hiring Insights</h3>
+                    <p>Understand interview patterns and eligibility for 100+ top companies.</p>
+                </div>
+                <div class="feature-card" onclick="window.location.hash='dsa'">
+                    <div class="feature-icon dsa-icon"></div>
+                    <h3>DSA Mastery</h3>
+                    <p>Topic-wise curated DSA sheets with direct links to practice problems.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>HirePrep</h3>
+                <p>Bridging the gap between learning and earning.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#jobs">Jobs</a></li>
+                        <li><a href="#prep">Prep</a></li>
+                        <li><a href="#dsa">DSA Sheet</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 HirePrep. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
